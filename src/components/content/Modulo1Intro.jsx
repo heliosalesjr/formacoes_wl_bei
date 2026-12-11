@@ -76,7 +76,7 @@ const Modulo1Intro = () => {
             Por fim, apresentamos{' '}
             <span className="font-semibold ">ferramentas e atividades</span> que podem 
             ajudar a engajar a turma, aproximando-os do tema, uns dos outros e mesmo de você, 
-            professor e professora.
+            educador e educadora.
           </p>
           
           <p className="text-slate-700 dark:text-slate-200 font-medium italic text-center pt-2 border-t border-slate-200 dark:border-slate-700">

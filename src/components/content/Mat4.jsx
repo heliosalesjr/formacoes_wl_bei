@@ -120,7 +120,7 @@ export default function Mat4() {
 
         <SectionCard icon={Users} title="Para o diagnóstico do perfil da turma, considere:">
           <ul className="list-disc list-inside space-y-1">
-            <li>O que meus alunos gostam de fazer? Quais atividades realizam fora da escola?</li>
+            <li>O que meus estudantes gostam de fazer? Quais atividades realizam fora da escola?</li>
             <li>Quais suas realidades?</li>
             <li>Quais seus planos para o futuro?</li>
             <li>Quem são as pessoas que admiram e por quê?</li>

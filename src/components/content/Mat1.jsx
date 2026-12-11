@@ -65,7 +65,7 @@ const Mat1 = () => {
               <FaUsersCog className="text-indigo-600 text-3xl mb-4" />
               <h3 className={`${titleFont.className} text-slate-700 dark:text-slate-200 font-bold text-lg mb-3`}>Interdisciplinaridade</h3>
               <p className="text-slate-700 dark:text-slate-200 text-sm md:text-base">
-                A proposta incentiva o trabalho interdisciplinar, permitindo que o professor de Matemática colabore com docentes de áreas como Português, Ciências e Geografia.
+                A proposta incentiva o trabalho interdisciplinar, permitindo que o educador de Matemática colabore com docentes de áreas como Português, Ciências e Geografia.
               </p>
             </div>
 

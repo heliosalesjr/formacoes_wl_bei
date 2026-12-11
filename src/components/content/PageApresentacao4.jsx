@@ -30,7 +30,7 @@ export default function PageApresentacao4() {
     {
       icon: Compass,
       title: "Visão geral da formação",
-      text: "Esta formação em Educação Financeira faz parte da metodologia da BEĨ Educação e propõe um percurso dividido em quatro ciclos formativos. A ideia é apoiar o professor passo a passo, desde o diagnóstico e planejamento até a aplicação prática em sala e a reflexão sobre os resultados.",
+      text: "Esta formação em Educação Financeira faz parte da metodologia da BEĨ Educação e propõe um percurso dividido em quatro ciclos formativos. A ideia é apoiar o educador passo a passo, desde o diagnóstico e planejamento até a aplicação prática em sala e a reflexão sobre os resultados.",
       color: "from-blue-50 to-blue-100 dark:from-blue-900/40 dark:to-blue-900/60 border-blue-300 dark:border-blue-700 text-blue-700",
     },
     {
@@ -54,7 +54,7 @@ export default function PageApresentacao4() {
     {
       icon: Handshake,
       title: "Conexão com a prática",
-      text: "A formação parte da realidade escolar e volta para ela. Cada proposta foi pensada para inspirar práticas de Educação Financeira que façam sentido no cotidiano das escolas e dialoguem com os alunos, suas famílias e a comunidade.",
+      text: "A formação parte da realidade escolar e volta para ela. Cada proposta foi pensada para inspirar práticas de Educação Financeira que façam sentido no cotidiano das escolas e dialoguem com os estudantes, suas famílias e a comunidade.",
       color: "from-pink-50 to-rose-100 dark:from-pink-900/40 dark:to-rose-900/60 border-pink-300 dark:border-pink-700 text-rose-700",
     },
   ];

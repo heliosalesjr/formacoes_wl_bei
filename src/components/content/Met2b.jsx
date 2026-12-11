@@ -12,7 +12,7 @@ const comparacao = [
     projeto: "Investigar quanto de água a escola consome.",
   },
   {
-    rotulo: "O que o aluno faz",
+    rotulo: "O que o estudante faz",
     atividade: "Recebe informações e produz um material de conscientização.",
     projeto: "Coleta e analisa dados reais da escola.",
   },
@@ -36,7 +36,7 @@ const comparacao = [
 
 const perguntas = [
   "Havia uma pergunta ou problema real para investigar?",
-  "Os alunos precisavam coletar/analisar informações ou dados?",
+  "Os estudantes precisavam coletar/analisar informações ou dados?",
   "Houve uma decisão, proposta, intervenção ou ação a partir do que descobriram?",
 ];
 
@@ -152,7 +152,7 @@ const Met2b = () => {
 
       {/* Frase-síntese */}
       <p className={`${titleFont.className} mt-10 text-center text-lg md:text-xl font-bold text-slate-800 dark:text-slate-100`}>
-        A diferença não está no tema, mas no que os alunos fazem com ele.
+        A diferença não está no tema, mas no que os estudantes fazem com ele.
       </p>
 
       {/* Três perguntas */}

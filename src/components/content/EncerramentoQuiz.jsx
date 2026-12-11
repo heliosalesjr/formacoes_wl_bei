@@ -15,7 +15,7 @@ import { titleFont } from "@/lib/fonts";
 const perguntas = [
   {
     id: 1,
-    enunciado: "Dos objetivos listados no Módulo 1, qual atividade prática é destacada como o ponto de partida para que o educador possa conhecer melhor seus alunos \"como vivem, seus sonhos\" e como a Educação Financeira pode se integrar à realidade deles?",
+    enunciado: "Dos objetivos listados no Módulo 1, qual atividade prática é destacada como o ponto de partida para que o educador possa conhecer melhor seus estudantes \"como vivem, seus sonhos\" e como a Educação Financeira pode se integrar à realidade deles?",
     opcoes: [
       "A) A apresentação da Estrutura do Livro do Estudante",
       "B) A discussão sobre a diferença entre Matemática Financeira e Educação Financeira",
@@ -24,10 +24,10 @@ const perguntas = [
     ],
     correta: 2,
     feedbacks: [
-      "Incorreto. Embora a apresentação da estrutura seja importante, não é a atividade prática destacada como ponto de partida para conhecer os alunos.",
-      "Incorreto. Essa discussão conceitual é relevante, mas não é a atividade prática inicial para conhecer a realidade dos alunos.",
-      "Correto! O diagnóstico do perfil da turma é a atividade prática essencial para conhecer como os alunos vivem, seus sonhos e integrar a Educação Financeira à realidade deles.",
-      "Incorreto. A familiarização com ferramentas é importante, mas não é o ponto de partida para conhecer os alunos e sua realidade.",
+      "Incorreto. Embora a apresentação da estrutura seja importante, não é a atividade prática destacada como ponto de partida para conhecer os estudantes.",
+      "Incorreto. Essa discussão conceitual é relevante, mas não é a atividade prática inicial para conhecer a realidade dos estudantes.",
+      "Correto! O diagnóstico do perfil da turma é a atividade prática essencial para conhecer como os estudantes vivem, seus sonhos e integrar a Educação Financeira à realidade deles.",
+      "Incorreto. A familiarização com ferramentas é importante, mas não é o ponto de partida para conhecer os estudantes e sua realidade.",
     ],
   },
   {
@@ -68,7 +68,7 @@ const perguntas = [
     id: 4,
     enunciado: "A estrutura de navegação do Módulo 1 sugere a abordagem de \"Metodologias Ativas\". Qual o principal objetivo dessas metodologias em sala de aula?",
     opcoes: [
-      "A) Aumentar o tempo de aula expositiva do professor",
+      "A) Aumentar o tempo de aula expositiva do educador",
       "B) Reduzir o diálogo e focar na leitura individual",
       "C) Colocar o estudante no centro do processo de aprendizagem, tornando-o protagonista",
       "D) Utilizar apenas tecnologia, eliminando o material físico",
@@ -100,7 +100,7 @@ const perguntas = [
   },
   {
     id: 6,
-    enunciado: "O que é fundamental ser estabelecido após o diagnóstico inicial, segundo a lógica das \"Metodologias Ativas\" mencionada no Módulo 1, para garantir o engajamento dos alunos?",
+    enunciado: "O que é fundamental ser estabelecido após o diagnóstico inicial, segundo a lógica das \"Metodologias Ativas\" mencionada no Módulo 1, para garantir o engajamento dos estudantes?",
     opcoes: [
       "A) A definição imediata do tema da próxima aula de Matemática",
       "B) O uso de um material didático estritamente teórico",
@@ -112,12 +112,12 @@ const perguntas = [
       "Incorreto. A definição de temas específicos não é o elemento fundamental mencionado para garantir engajamento.",
       "Incorreto. Material estritamente teórico não está alinhado com a proposta de Metodologias Ativas.",
       "Incorreto. A leitura de artigos científicos longos não é a estratégia de engajamento destacada.",
-      "Correto! O Fator de Mobilização é fundamental, pois conecta o tema à realidade e aos sonhos dos alunos, garantindo engajamento genuíno.",
+      "Correto! O Fator de Mobilização é fundamental, pois conecta o tema à realidade e aos sonhos dos estudantes, garantindo engajamento genuíno.",
     ],
   },
   {
     id: 7,
-    enunciado: "Na estrutura do material didático, o que é sugerido para que o professor utilize como um recurso para auxiliar na sua prática e planejamento, complementando o Livro do Estudante?",
+    enunciado: "Na estrutura do material didático, o que é sugerido para que o educador utilize como um recurso para auxiliar na sua prática e planejamento, complementando o Livro do Estudante?",
     opcoes: [
       "A) O Manual de Economia Global",
       "B) O Guia de Investimentos para Educadores",
@@ -128,8 +128,8 @@ const perguntas = [
     feedbacks: [
       "Incorreto. Não há menção a um Manual de Economia Global como recurso complementar.",
       "Incorreto. O Guia de Investimentos não é o material sugerido para auxiliar o planejamento.",
-      "Incorreto. O Livro de Registros Financeiros Pessoais não é mencionado como recurso para o professor.",
-      "Perfeito! O Caderno do Educador é o recurso sugerido para auxiliar o professor na sua prática e planejamento.",
+      "Incorreto. O Livro de Registros Financeiros Pessoais não é mencionado como recurso para o educador.",
+      "Perfeito! O Caderno do Educador é o recurso sugerido para auxiliar o educador na sua prática e planejamento.",
     ],
   },
   {

@@ -74,7 +74,7 @@ const Met2 = () => {
                 <p className="text-sm md:text-base text-slate-100 leading-relaxed">
                   A Aprendizagem Baseada em Projetos é uma <strong className="bg-slate-50 dark:bg-slate-700 text-blue-800 dark:text-blue-300 px-1.5 py-0.5 rounded font-semibold">metodologia ativa</strong> que se apoia na resolução de um problema
                   ou no desenvolvimento de um projeto que tenha <strong className="bg-slate-50 dark:bg-slate-700 text-blue-800 dark:text-blue-300 px-1.5 py-0.5 rounded font-semibold">relação com a vida dos estudantes fora da sala de aula.</strong>
-                  {' '}Os alunos selecionam muitos aspectos de sua tarefa e são motivados por problemas do mundo real que podem,
+                  {' '}Os estudantes selecionam muitos aspectos de sua tarefa e são motivados por problemas do mundo real que podem,
                   e em muitos casos irão, <strong className="bg-slate-50 dark:bg-slate-700 text-blue-800 dark:text-blue-300 px-1.5 py-0.5 rounded font-semibold">contribuir para a sua comunidade</strong>. Para desenvolver um projeto, os estudantes
                   precisam lidar com <strong className="bg-slate-50 dark:bg-slate-700 text-blue-800 dark:text-blue-300 px-1.5 py-0.5 rounded font-semibold">questões interdisciplinares</strong>, trabalhar em equipe, tomar decisões e <strong className="bg-slate-50 dark:bg-slate-700 text-blue-800 dark:text-blue-300 px-1.5 py-0.5 rounded font-semibold">assumir o protagonismo</strong>.
                   <br /><br />

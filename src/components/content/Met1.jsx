@@ -63,7 +63,7 @@ const Met1 = () => {
           <div>
             <h3 className={`${titleFont.className} text-lg font-bold text-slate-800 dark:text-slate-200`}>Aprendizagem Baseada em Projetos (ABP)</h3>
             <p className="text-slate-600 dark:text-slate-300 text-sm">
-              Os alunos aprendem ao desenvolver projetos aplicáveis no mundo real.
+              Os estudantes aprendem ao desenvolver projetos aplicáveis no mundo real.
             </p>
           </div>
         </div>
@@ -73,7 +73,7 @@ const Met1 = () => {
           <div>
             <h3 className={`${titleFont.className} text-lg font-bold text-slate-800 dark:text-slate-200`}>Rotação por Estações</h3>
             <p className="text-slate-600 dark:text-slate-300 text-sm">
-              Os alunos circulam por diferentes atividades e recursos, por estações, em uma mesma aula.
+              Os estudantes circulam por diferentes atividades e recursos, por estações, em uma mesma aula.
             </p>
           </div>
         </div>
