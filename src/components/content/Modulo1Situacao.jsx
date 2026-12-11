@@ -53,7 +53,7 @@ const Modulo1Situacao = () => {
             >
               <Image
                 src="/sad.webp"
-                alt="Aprendizagem baseada em projetos"
+                alt="Casal à mesa da cozinha diante de contas e de um notebook; a mulher cobre o rosto com as mãos enquanto o homem a conforta"
                 fill
                 className="object-cover object-center"
                 priority

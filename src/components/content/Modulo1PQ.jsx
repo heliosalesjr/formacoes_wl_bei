@@ -41,7 +41,7 @@ const Modulo1PQ = () => {
         <div className="flex items-center justify-center mb-6">
           <Image
             src="/pq-logo.png"
-            alt="Logo Por Quê"
+            alt="Logotipo do Por Quê?"
             width={200}
             height={71}
             className="h-16 w-auto"

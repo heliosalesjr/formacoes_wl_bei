@@ -105,7 +105,7 @@ export default function Mat4() {
         {/* IMAGEM 1 - Após introdução sobre perfil da turma */}
         <ImageSection 
           src="/stu1.jpg" 
-          alt="Estudantes interagindo em sala de aula"
+          alt="Estudante apresentando um trabalho para a turma diante de um quadro branco"
           caption="Conhecer os interesses dos estudantes é fundamental para uma aprendizagem significativa"
         />
 
@@ -134,7 +134,7 @@ export default function Mat4() {
         {/* IMAGEM 2 - Após reflexão, antes das sugestões práticas */}
         <ImageSection 
           src="/stu3.jpg" 
-          alt="Educador conduzindo atividade participativa"
+          alt="Grupo de estudantes de mochila reunido, conversando com um educador"
           caption="Ferramentas participativas aproximam educadores e estudantes"
         />
 
@@ -163,7 +163,7 @@ export default function Mat4() {
         {/* IMAGEM 3 - Antes da última seção, destacando diagnóstico */}
         <ImageSection 
           src="/stu2.jpg" 
-          alt="Estudantes realizando atividades de diagnóstico"
+          alt="Duas estudantes sentadas no chão do pátio da escola, escrevendo em seus cadernos"
           caption="Atividades diagnósticas ajudam a identificar conhecimentos prévios e direcionar o ensino"
         />
 

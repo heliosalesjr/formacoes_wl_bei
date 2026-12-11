@@ -52,7 +52,7 @@ const Met2 = () => {
             >
               <Image
                 src="/proj2.jpg"
-                alt="Aprendizagem baseada em projetos"
+                alt="Grupo de pessoas em roda unindo as mãos no centro, em volta de uma mesa de trabalho"
                 fill
                 className="object-cover object-center"
                 priority

@@ -62,7 +62,7 @@ const Met5b = () => {
             >
               <Image
                 src="/handsz.jpg"
-                alt="Fator de Mobilização"
+                alt="Mãos de pessoas de diferentes tons de pele segurando os punhos umas das outras, formando uma corrente"
                 fill
                 className="object-cover object-center"
                 priority
@@ -115,7 +115,7 @@ const Met5b = () => {
                 >
                   <Image
                   src="/exemplo.png"
-                  alt="Exemplo de projeto"
+                  alt="Quadro PPDA do 7º ano relacionando os capítulos do Livro do Estudante às sugestões de atividade do Caderno do Educador"
                   width={800}
                   height={400}
                   className="rounded-lg shadow-lg w-full h-auto"
@@ -173,7 +173,7 @@ const Met5b = () => {
             </button>
             <Image
               src="/exemplo.png"
-              alt="Exemplo de projeto ampliado"
+              alt="Quadro PPDA do 7º ano, visão geral: à esquerda, o sumário do Livro do Estudante em quatro partes, de Consumo vs. consumismo a É possível multiplicar sonhos, com os dez capítulos; à direita, quatro sugestões de PPDA do Caderno do Educador — infográfico sobre consumo e consumismo (p. 23), podcast sobre administrar o dinheiro (p. 25), mapa mental sobre poupança e descontos (p. 26) e sala de aula invertida ou mural do aprendizado (p. 27)"
               width={1600}
               height={800}
               className="w-full h-auto max-h-[90vh] object-contain rounded-lg shadow-2xl"

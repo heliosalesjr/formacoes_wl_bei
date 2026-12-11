@@ -10,7 +10,20 @@ import { Autoplay } from 'swiper/modules'
 import 'swiper/css'
 import 'swiper/css/autoplay'
 
-const images = ['fin1.jpg', 'piggy3.png', 'fin3.jpg']
+const images = [
+  {
+    src: 'fin1.jpg',
+    alt: 'Tela de computador exibindo um gráfico de velas do mercado financeiro, com cotações em alta e em baixa.',
+  },
+  {
+    src: 'piggy3.png',
+    alt: 'Mão colocando uma moeda de um real em um cofre de porquinho, com outras moedas sobre a mesa.',
+  },
+  {
+    src: 'fin3.jpg',
+    alt: 'Pessoa entregando um cartão de crédito a um atendente, ao lado de uma máquina de cartão.',
+  },
+]
 
 const EFIntro = () => {
 
@@ -63,8 +76,8 @@ const EFIntro = () => {
         {images.map((img, idx) => (
           <SwiperSlide key={idx} className="relative">
             <Image
-              src={`/${img}`}
-              alt={`Slide ${idx + 1}`}
+              src={`/${img.src}`}
+              alt={img.alt}
               fill
               sizes="100vw"
               className="object-cover"

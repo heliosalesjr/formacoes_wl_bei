@@ -33,7 +33,7 @@ const EF4 = () => {
       <div className="relative min-h-[60vh] w-full">
         <Image
           src="/bei_banner.jpeg" // Caminho relativo à pasta /public
-          alt="Banner BEĨ Educação"
+          alt="Banner da BEĨ Educação: o logotipo sobre a foto de jovens sentados no chão estudando com cadernos e notebook"
           fill
           className="object-cover object-top transition-transform duration-500 ease-in-out hover:scale-105"
           priority

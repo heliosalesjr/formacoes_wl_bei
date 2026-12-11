@@ -45,7 +45,7 @@ export default function Met4() {
         <div className="flex flex-col items-center text-center space-y-4">
           <Image
             src="/abp.jpg"
-            alt="Capa do livro Aprendizagem baseada em projetos"
+            alt="Capa do livro Aprendizagem baseada em Projetos: educação diferenciada para o século XXI, de William N. Bender, editora Penso"
             width={300}
             height={400}
             className="rounded-xl shadow-md"

@@ -36,7 +36,7 @@ const PageApresentacao2 = () => {
           <div className="relative overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300">
             <Image
               src="/teach_intro1.jpg"
-              alt="Imagem ilustrativa"
+              alt="Educadora sorridente segurando um caderno em uma sala de aula, com um quadro branco ao fundo"
               width={300}
               height={300}
               className="rounded-xl object-cover hover:scale-105 transition-transform duration-300"

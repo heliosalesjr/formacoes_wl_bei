@@ -37,7 +37,7 @@ const PageApresentacaoAoFinal = () => {
         <div className="relative w-full h-full min-h-[300px] overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300">
           <Image
             src="/check.jpg"
-            alt="Imagem ilustrativa"
+            alt="Marca de visto vermelha sobre o primeiro de uma sequência de quadrados desenhados em uma folha de papel"
             fill
             className="object-cover transition-transform duration-300 hover:scale-105"
             sizes="(max-width: 768px) 100vw, 33vw"

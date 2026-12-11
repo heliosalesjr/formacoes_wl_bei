@@ -51,7 +51,7 @@ const Met5 = () => {
             >
               <Image
                 src="/game.jpg"
-                alt="Fator de Mobilização"
+                alt="Tabuleiro de jogo visto de cima, com peões coloridos distribuídos pelas casas e um dado ao lado"
                 fill
                 className="object-cover object-center"
                 priority

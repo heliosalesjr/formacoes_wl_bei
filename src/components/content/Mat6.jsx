@@ -77,7 +77,7 @@ const Mat6 = () => {
                 >
                   <Image
                     src="/padlet-logo.png"
-                    alt="Logo Padlet"
+                    alt="Logotipo do Padlet"
                     width={200}
                     height={62}
                     className="h-12 md:h-14 w-auto mx-auto"
@@ -121,7 +121,7 @@ const Mat6 = () => {
             >
               <Image
                 src="/padlet_exemplo.png"
-                alt="Exemplo Padlet"
+                alt="Mural do Padlet do Programa de Educação Financeira, com publicações enviadas por turmas"
                 fill
                 className="object-contain"
                 priority
@@ -180,7 +180,7 @@ const Mat6 = () => {
             </button>
             <Image
               src="/padlet_exemplo.png"
-              alt="Exemplo Padlet ampliado"
+              alt="Mural do Padlet 'Programa de Educação Financeira — Aprendendo a lidar com dinheiro — BEI EDUCAÇÃO/SME RJ 2025, 4º ano', com publicações de turmas trazendo relatos de educadores, fotos de atividades e trabalhos dos estudantes"
               width={1600}
               height={900}
               className="w-full h-auto max-h-[90vh] object-contain rounded-lg shadow-2xl"
