@@ -99,7 +99,7 @@ export default function HeroBento({
             </a>
           </div>
 
-          {/* ── Cell 3: Stat ── col 4, row 2 (hidden on mobile) */}
+          {/* ── Cell 3: Logotipo da coleção ── col 4, row 2 (hidden on mobile) */}
           <div className="hidden md:block relative md:col-span-1 md:row-span-1 aspect-square rounded-2xl bg-emerald-500 overflow-hidden transition-all duration-500 hover:-translate-y-1 hover:shadow-2xl hover:shadow-emerald-400/50">
             <div className="absolute inset-[10%]">
               <Image
