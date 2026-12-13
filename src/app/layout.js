@@ -1,7 +1,7 @@
 import "./globals.css";
 import ClientShell from '@/components/ClientShell';
 
-const SITE_URL = 'https://educacaofinanceiram1.beieducacaopedagogico.com';
+const SITE_URL = 'https://www.educacaofinanceiram1.beieducacaopedagogico.com';
 const TITULO = 'BEĨ Educação — Formação Aprendendo a Lidar com Dinheiro, Módulo 1';
 const DESCRICAO = 'Introdução à educação financeira na escola: endividamento das famílias, formação cidadã, Aprendizagem Baseada em Projetos e o material didático da coleção.';
 
